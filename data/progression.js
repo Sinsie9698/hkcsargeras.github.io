@@ -55,9 +55,9 @@ window.HKC_PROGRESSION = {
                 name: "The Unbinding of Kith'ix",
                 rio: "the-unbinding-of-kithix",
                 noBadge: true,
-                ranks: { world: 408, region: 91, realm: 8 },
+                ranks: { world: 409, region: 91, realm: 8 },
                 bosses: [
-                    { name: "Kith'ix", icon: 3513, heroic: true, mythic: { progress: 2, pulls: 35 } }
+                    { name: "Kith'ix", icon: 3513, heroic: true, mythic: { killed: "2026-12-15", region: 91, realm: 8 } }
                 ]
             }
         ]
